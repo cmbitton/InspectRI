@@ -17570,12 +17570,12 @@
     "id": "790213",
     "name": "OCEAN COMMUNITY UNITED THEATRE",
     "address": "5 CANAL ST WESTERLY RI 02891",
-    "last_inspection": "10-27-2025",
+    "last_inspection": "11-30-2026",
     "license_type": "Food Service (Non-Profit)",
     "lat": 41.3799075,
     "lng": -71.82945029999999,
-    "violation_count": 3,
-    "risk_score": 6,
+    "violation_count": 5,
+    "risk_score": 7,
     "google_category": "other"
   },
   {
@@ -70431,5 +70431,18 @@
     "risk_score": 1,
     "google_category": "restaurant",
     "cuisine": "american"
+  },
+  {
+    "id": "250469",
+    "name": "SOUTH  KINGSTOWN NURSING & REHAB CTR",
+    "address": "2115 SOUTH COUNTY TRAIL SOUTH KINGSTOWN RI 02892",
+    "last_inspection": "11-30-2026",
+    "license_type": "Seats - 50 or More",
+    "lat": 41.5025448,
+    "lng": -71.562587,
+    "violation_count": 4,
+    "risk_score": 7,
+    "google_category": "healthcare",
+    "cuisine": "other"
   }
 ]
