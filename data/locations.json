@@ -70532,5 +70532,43 @@
     "risk_score": 1,
     "google_category": "restaurant",
     "cuisine": "breakfast"
+  },
+  {
+    "id": "245847",
+    "name": "CLEATS SPORTS CLUB",
+    "address": "116 GRANITE STREET WESTERLY RI 02891",
+    "last_inspection": "12-14-2026",
+    "license_type": "Seats - 50 or More",
+    "lat": 41.3714681,
+    "lng": -71.8190528,
+    "violation_count": 1,
+    "risk_score": 2,
+    "google_category": "restaurant",
+    "cuisine": "other"
+  },
+  {
+    "id": "253109",
+    "name": "GOLDEN PALACE RESTAURANT",
+    "address": "1165 HIGH STREET CUMBERLAND RI 02864",
+    "last_inspection": "12-14-2026",
+    "license_type": "Seats -  Less than 50",
+    "lat": 41.925033,
+    "lng": -71.398977,
+    "violation_count": 8,
+    "risk_score": 13,
+    "google_category": "restaurant",
+    "cuisine": "chinese"
+  },
+  {
+    "id": "937415",
+    "name": "KWIK STOP",
+    "address": "74 FRIENDSHIP STREET WESTERLY RI 02891",
+    "last_inspection": "12-14-2026",
+    "license_type": "Cash Registers - 1-2",
+    "lat": 41.3838717,
+    "lng": -71.8251733,
+    "violation_count": 3,
+    "risk_score": 5,
+    "google_category": "grocery"
   }
 ]
