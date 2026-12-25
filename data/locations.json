@@ -49673,12 +49673,12 @@
     "id": "263140",
     "name": "SHELL",
     "address": "2200 PAWTUCKET AVE EAST PROVIDENCE RI 02914",
-    "last_inspection": "01-06-2025",
+    "last_inspection": "12-22-2026",
     "license_type": "Food Processor Retail - In-State",
     "lat": 41.815813,
     "lng": -71.3564581,
-    "violation_count": 1,
-    "risk_score": 1,
+    "violation_count": 0,
+    "risk_score": 0,
     "google_category": "grocery"
   },
   {
@@ -52820,12 +52820,12 @@
     "id": "358273",
     "name": "SEASONS CORNER MARKET SHELL",
     "address": "207 E MAIN RD MIDDLETOWN RI 02842",
-    "last_inspection": "09-25-2024",
+    "last_inspection": "12-23-2026",
     "license_type": "Food Processor Retail - In-State",
     "lat": 41.5184843,
     "lng": -71.293917,
-    "violation_count": 4,
-    "risk_score": 7,
+    "violation_count": 0,
+    "risk_score": 0,
     "google_category": "grocery"
   },
   {
@@ -54777,12 +54777,12 @@
     "id": "263468",
     "name": "SHELL FOOD MART",
     "address": "1075 NORTH MAIN STREET PROVIDENCE RI 02904",
-    "last_inspection": "07-25-2024",
+    "last_inspection": "12-23-2026",
     "license_type": "Food Processor Retail - In-State",
     "lat": 41.8496661,
     "lng": -71.4027551,
-    "violation_count": 2,
-    "risk_score": 3,
+    "violation_count": 1,
+    "risk_score": 1,
     "google_category": "grocery"
   },
   {
@@ -70913,5 +70913,30 @@
     "risk_score": 5,
     "google_category": "restaurant",
     "cuisine": "other"
+  },
+  {
+    "id": "939155",
+    "name": "VEER NJ Mart",
+    "address": "481 CLINTON STREET WOONSOCKET RI 02895",
+    "last_inspection": "12-23-2026",
+    "license_type": "Cash Registers - 1-2",
+    "lat": 42.00674720000001,
+    "lng": -71.50548580000002,
+    "violation_count": 0,
+    "risk_score": 0,
+    "google_category": "grocery"
+  },
+  {
+    "id": "865910",
+    "name": "CRUMBL COOKIES-SMITHFIELD",
+    "address": "371 PUTNAM PIKE SMITHFIELD RI 02917",
+    "last_inspection": "12-22-2026",
+    "license_type": "Food Processor Retail - In-State",
+    "lat": 41.8771498,
+    "lng": -71.5191131,
+    "violation_count": 8,
+    "risk_score": 13,
+    "google_category": "restaurant",
+    "cuisine": "breakfast"
   }
 ]
