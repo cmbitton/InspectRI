@@ -358,19 +358,6 @@
     "google_category": "restaurant"
   },
   {
-    "id": "866130",
-    "name": "VARSITY LUXURY SPORTS BAR",
-    "address": "289 ATWELLS AVENUE PROVIDENCE RI 02903",
-    "last_inspection": "04-09-2026",
-    "license_type": "Seats - 50 or More",
-    "lat": 41.823888,
-    "lng": -71.42753859999999,
-    "violation_count": 11,
-    "risk_score": 15,
-    "google_category": "restaurant",
-    "cuisine": "other"
-  },
-  {
     "id": "936889",
     "name": "UNION SUPERMARKET",
     "address": "895 ELMWOOD AVENUE PROVIDENCE RI 02907",
@@ -991,12 +978,12 @@
     "id": "261621",
     "name": "WALMART NO 2225",
     "address": "7 DOWLING VILLAGE BOULEVARD NORTH SMITHFIELD RI 02896",
-    "last_inspection": "03-03-2026",
+    "last_inspection": "12-18-2026",
     "license_type": "Cash Registers - 6 or more",
     "lat": 41.97630729999999,
     "lng": -71.5054394,
-    "violation_count": 5,
-    "risk_score": 7,
+    "violation_count": 0,
+    "risk_score": 0,
     "google_category": "restaurant",
     "cuisine": "breakfast"
   },
@@ -6358,18 +6345,6 @@
     "cuisine": "other"
   },
   {
-    "id": "856837",
-    "name": "7 ELEVEN NO 41821H",
-    "address": "1253 NEWPORT AVE PAWTUCKET RI 02861",
-    "last_inspection": "03-24-2026",
-    "license_type": "Cash Registers - 3-5",
-    "lat": 41.8884874,
-    "lng": -71.35364249999999,
-    "violation_count": 0,
-    "risk_score": 0,
-    "google_category": "grocery"
-  },
-  {
     "id": "866194",
     "name": "SENJOY",
     "address": "400 WARWICK AVENUE WARWICK RI 02888",
@@ -7656,18 +7631,6 @@
     "risk_score": 6,
     "cuisine": "american",
     "google_category": "restaurant"
-  },
-  {
-    "id": "789575",
-    "name": "MOM VONYEE VARIETY STORE",
-    "address": "114 VALLEY ST PROVIDENCE RI 02909",
-    "last_inspection": "01-13-2026",
-    "license_type": "Cash Registers - 1-2",
-    "lat": 41.8200362,
-    "lng": -71.4406011,
-    "violation_count": 6,
-    "risk_score": 9,
-    "google_category": "other"
   },
   {
     "id": "856769",
@@ -10080,19 +10043,6 @@
     "violation_count": 4,
     "risk_score": 6,
     "google_category": "other"
-  },
-  {
-    "id": "770862",
-    "name": "LOCALZ BURGER & COCTAILS",
-    "address": "4 STAFFORD ROAD  TIVERTON RI 02878",
-    "last_inspection": "09-02-2026",
-    "license_type": "Seats - 50 or More",
-    "lat": 41.66395319999999,
-    "lng": -71.1534156,
-    "violation_count": 1,
-    "risk_score": 3,
-    "cuisine": "american",
-    "google_category": "restaurant"
   },
   {
     "id": "771334",
@@ -20004,19 +19954,6 @@
     "google_category": "grocery"
   },
   {
-    "id": "938203",
-    "name": "DEBBIES",
-    "address": "100 WASHINGTON STREET PROVIDENCE RI 02903",
-    "last_inspection": "10-08-2025",
-    "license_type": "Seats -  Less than 50",
-    "lat": 41.8231342,
-    "lng": -71.414479,
-    "violation_count": 1,
-    "risk_score": 1,
-    "google_category": "restaurant",
-    "cuisine": "other"
-  },
-  {
     "id": "938234",
     "name": "SEASONS CORNER MARKET",
     "address": "SEASONS CORNER MARKET PAWTUCKET RI 02860",
@@ -20335,18 +20272,6 @@
     "violation_count": 0,
     "risk_score": 0,
     "google_category": "other"
-  },
-  {
-    "id": "247076",
-    "name": "SANDYS FINE FOOD EMPORIUM",
-    "address": "15 POST ROAD WESTERLY RI 02891",
-    "last_inspection": "10-06-2025",
-    "license_type": "Cash Registers - 1-2",
-    "lat": 41.35597360000001,
-    "lng": -71.80564629999999,
-    "violation_count": 0,
-    "risk_score": 0,
-    "google_category": "grocery"
   },
   {
     "id": "248215",
@@ -21336,18 +21261,6 @@
     "risk_score": 7,
     "cuisine": "pizza",
     "google_category": "restaurant"
-  },
-  {
-    "id": "938911",
-    "name": "BITTER SWEET",
-    "address": "23 ALDRICH AVE CRANSTON RI 02920",
-    "last_inspection": "09-30-2025",
-    "license_type": "Mobile Food Service",
-    "lat": 41.7805387,
-    "lng": -71.47002599999999,
-    "violation_count": 0,
-    "risk_score": 0,
-    "google_category": "other"
   },
   {
     "id": "240456",
@@ -23567,18 +23480,6 @@
     "risk_score": 0,
     "google_category": "restaurant",
     "cuisine": "breakfast"
-  },
-  {
-    "id": "248622",
-    "name": "732 HIGH STREET MARKET INC",
-    "address": "732 HIGH STREET CUMBERLAND RI 02864",
-    "last_inspection": "09-11-2025",
-    "license_type": "Cash Registers - 1-2",
-    "lat": 41.9200329,
-    "lng": -71.3971044,
-    "violation_count": 2,
-    "risk_score": 2,
-    "google_category": "grocery"
   },
   {
     "id": "248644",
@@ -48502,19 +48403,6 @@
     "google_category": "grocery"
   },
   {
-    "id": "856859",
-    "name": "THE LANDING PROVIDENCE LLC",
-    "address": "101 DYER ST PROVIDENCE RI 02903",
-    "last_inspection": "04-13-2026",
-    "license_type": "Seats -  Less than 50",
-    "lat": 41.8235995,
-    "lng": -71.4085739,
-    "violation_count": 5,
-    "risk_score": 6,
-    "cuisine": "breakfast",
-    "google_category": "restaurant"
-  },
-  {
     "id": "865579",
     "name": "PONTIAC FOOD MART",
     "address": "527 PONTIAC AVE CRANSTON RI 02910",
@@ -50362,19 +50250,6 @@
     "google_category": "other"
   },
   {
-    "id": "937877",
-    "name": "MELLY T'S BAKEHOUSE",
-    "address": "6 MACINTOSH DRIVE GREENVILLE RI 02828",
-    "last_inspection": "12-12-2024",
-    "license_type": "Cottage Food Manufacture",
-    "lat": 41.887152,
-    "lng": -71.5582835,
-    "violation_count": 0,
-    "risk_score": 0,
-    "google_category": "restaurant",
-    "cuisine": "breakfast"
-  },
-  {
     "id": "714232",
     "name": "MASON GROCERY",
     "address": "521 ELM ST  WOONSOCKET RI 02895",
@@ -51456,19 +51331,6 @@
     "google_category": "restaurant"
   },
   {
-    "id": "414280",
-    "name": "WILLIE'S",
-    "address": "75 CHESTNUT ST PROVIDENCE RI 02903",
-    "last_inspection": "11-12-2024",
-    "license_type": "Food Service (Non-Profit)",
-    "lat": 41.8190855,
-    "lng": -71.4126081,
-    "violation_count": 0,
-    "risk_score": 0,
-    "google_category": "restaurant",
-    "cuisine": "other"
-  },
-  {
     "id": "662661",
     "name": "P AND A AFRICAN MARKET",
     "address": "855 NEWPORT AVE PAWTUCKET RI 02861",
@@ -51522,12 +51384,12 @@
     "id": "253593",
     "name": "CHRISTINA'S PLACE",
     "address": "75 OAK STREET WESTERLY RI 02891",
-    "last_inspection": "11-07-2024",
+    "last_inspection": "12-16-2026",
     "license_type": "Seats -  Less than 50",
     "lat": 41.38346809999999,
     "lng": -71.8167411,
-    "violation_count": 2,
-    "risk_score": 6,
+    "violation_count": 0,
+    "risk_score": 0,
     "cuisine": "breakfast",
     "google_category": "restaurant"
   },
@@ -58775,19 +58637,6 @@
     "cuisine": "other"
   },
   {
-    "id": "771349",
-    "name": "110 GRILL",
-    "address": "100 SABIN ST PROVIDENCE RI 02903",
-    "last_inspection": "04-30-2026",
-    "license_type": "Seats - 50 or More",
-    "lat": 41.8236724,
-    "lng": -71.4165113,
-    "violation_count": 4,
-    "risk_score": 7,
-    "cuisine": "american",
-    "google_category": "restaurant"
-  },
-  {
     "id": "254146",
     "name": "ST MARTIN DEPORRES CENTER",
     "address": "160 CRANSTON STREET PROVIDENCE RI 02907",
@@ -62109,19 +61958,6 @@
     "risk_score": 0,
     "google_category": "restaurant",
     "cuisine": "breakfast"
-  },
-  {
-    "id": "951832",
-    "name": "VARSITY LUXURY SPORTS BAR",
-    "address": "289 ATWELLS AVE PROVIDENCE RI 02903",
-    "last_inspection": "06-09-2026",
-    "license_type": "Mobile Food Service",
-    "lat": 41.823888,
-    "lng": -71.42753859999999,
-    "violation_count": 0,
-    "risk_score": 0,
-    "google_category": "restaurant",
-    "cuisine": "other"
   },
   {
     "id": "951833",
